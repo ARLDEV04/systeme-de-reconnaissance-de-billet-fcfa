@@ -1,1 +1,8 @@
-
+tensorflow 
+pandas 
+pillow 
+matplotlib 
+scikit-learn 
+ipykernel
+numpy
+gradio
