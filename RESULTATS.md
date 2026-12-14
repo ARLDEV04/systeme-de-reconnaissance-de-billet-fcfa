@@ -20,3 +20,4 @@ MobileNetV3 est nettement meilleur en validation, mais l’écart au test n’es
 
 - Les billets de 500 et de 5 000 sont tous reconnus, mais le modèle répond souvent ces deux valeurs à tort (44 réponses sur 50 sont 500 ou 5 000).
 - Le billet de 2 000 est le plus souvent confondu avec celui de 5 000.
+- Aucun billet de 1000 n'est correctement reconnu ce qui est alarmant.
