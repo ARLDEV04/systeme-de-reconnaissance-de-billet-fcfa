@@ -1,6 +1,7 @@
 tensorflow 
 pandas 
 pillow 
+pillow-heif
 matplotlib 
 scikit-learn 
 ipykernel

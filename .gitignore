@@ -3,3 +3,4 @@ __pycache__/
 .ipynb_checkpoints/
 photos_originales/
 preparer_donnees.py
+generalisation_img
